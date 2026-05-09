@@ -1,0 +1,15 @@
+# JMeter logs
+jmeter.log
+
+# Abaikan isi folder tapi biarkan foldernya tetap ada
+data/*
+results/*
+reports/*
+
+# Kecualikan file .gitkeep agar folder terupload ke GitHub
+!data/.gitkeep
+!results/.gitkeep
+!reports/.gitkeep
+
+# Kecualikan file contoh agar user tahu formatnya
+!data/users_sips.csv.example
